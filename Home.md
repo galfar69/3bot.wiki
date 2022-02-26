@@ -1,3 +1,3 @@
-Welcome to the 3B3tOT wiki!
+Welcome to the 3bot wiki!
 
-there will be [Usage](#)
+If you want to know how to use the commands or what commands are in the bot, please visit **[Commands](https://github.com/galfar69/3bot/wiki/Commands)** Page
