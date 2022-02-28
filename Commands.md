@@ -11,6 +11,7 @@ Commands will have different prefix based on the settings, official prefix is: *
 * [Health](#health)
 * [Hunger](#hunger)
 * [Message](#messagewhisper)
+* [Uptime](#uptime)
 
 # Commands
 
@@ -80,3 +81,10 @@ Commands will have different prefix based on the settings, official prefix is: *
 
    ### Discord
    `!msg <Player> <Message>`
+
+
+*  ## Uptime
+   Used to Display how long has the bot been online
+
+   ### Minecraft & Discord
+   `!uptime`
